@@ -1,0 +1,21 @@
+/*
+
+You want missiles?
+
+WE HAVE NUKES
+
+*/
+
+Blocks.scathe.size = 10;
+Blocks.scathe.shoot.firstShotDelay = 3;
+Blocks.scathe.reload = 1350;
+Blocks.scathe.shake = 25
+
+
+Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.armor = 20;
+Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.health = 480;
+Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.weapons.get(0).bullet.splashDamage = 3650;
+Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.weapons.get(0).bullet.splashDamageRadius = 154;
+Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.trailLength = 144;
+Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.lifetime = 165;
+Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.speed = 11.5;
