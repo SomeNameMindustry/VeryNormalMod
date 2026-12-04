@@ -8,7 +8,7 @@ UnitTypes.precept.health = 7500;
 UnitTypes.precept.armor = 47;
 UnitTypes.precept.speed = 0.23;
 
-UnitTypes.precept.weapons.get(0).reload = 540;
+UnitTypes.precept.weapons.get(0).reload = 480;
 UnitTypes.precept.weapons.get(0).bullet.fragBullet.spawnUnit = UnitTypes.stell;
 UnitTypes.precept.weapons.get(0).bullet.fragBullets = 1;
 UnitTypes.precept.weapons.get(0).bullet.damage = 5;
