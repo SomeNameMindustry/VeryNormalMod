@@ -21,10 +21,10 @@ Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.lifetime = 165;
 Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.speed = 11.5;
 
 
-
+Blocks.scathe.ammoTypes.get(Items.surgeAlloy).spawnUnit.lifetime = 52;
 Blocks.scathe.ammoTypes.get(Items.surgeAlloy).spawnUnit.speed = 11;
 Blocks.scathe.ammoTypes.get(Items.surgeAlloy).spawnUnit.weapons.get(0).bullet.fragBullets = 11;
 Blocks.scathe.ammoTypes.get(Items.surgeAlloy).spawnUnit.weapons.get(0).bullet.fragSpread = 45;
-Blocks.scathe.ammoTypes.get(Items.surgeAlloy).spawnUnit.weapons.get(0).bullet.fragBullet.spawnUnit.rotateSpeed = 12.5;
+Blocks.scathe.ammoTypes.get(Items.surgeAlloy).spawnUnit.weapons.get(0).bullet.fragBullet.spawnUnit.rotateSpeed = 5.5;
 Blocks.scathe.ammoTypes.get(Items.surgeAlloy).spawnUnit.weapons.get(0).bullet.fragBullet.spawnUnit.missileAccelTime = 0;
 Blocks.scathe.ammoTypes.get(Items.surgeAlloy).reloadMultiplier = 0.3;
