@@ -8,7 +8,7 @@ Blocks.titan.health = 8000;
 Blocks.titan.armor = 45;
 Blocks.titan.requirements = ItemStack.with(Items.thorium, 800, Items.silicon, 600, Items.tungsten, 500);
 Blocks.titan.range = 850;
-Blocks.titan.reload = 552;
+Blocks.titan.reload = 364;
 Blocks.titan.itemCapacity = 40;
 Blocks.titan.maxAmmo = 48;
 Blocks.titan.size = 8;
@@ -20,3 +20,18 @@ Blocks.titan.ammoTypes.get(Items.thorium).damage = 1050;
 Blocks.titan.ammoTypes.get(Items.thorium).splashDamage = 1400;
 Blocks.titan.ammoTypes.get(Items.thorium).splashDamageRadius = 130;
 
+Blocks.titan.ammoTypes.get(Items.oxide).speed = 13;
+Blocks.titan.ammoTypes.get(Items.oxide).reloadMultiplier = 1.3;
+Blocks.titan.ammoTypes.get(Items.oxide).splashDamageRadius = 44;
+Blocks.titan.ammoTypes.get(Items.oxide).lifetime = 35;
+Blocks.titan.ammoTypes.get(Items.oxide).splashDamage = 720;
+
+Blocks.titan.ammoTypes.get(Items.carbide).fragBullets = 48;
+Blocks.titan.ammoTypes.get(Items.carbide).fragLifeMin = 0.5;
+Blocks.titan.ammoTypes.get(Items.carbide).fragVelocityMax = 15;
+Blocks.titan.ammoTypes.get(Items.carbide).fragBullet.splashDamageRadius  =44;
+Blocks.titan.ammoTypes.get(Items.carbide).fragVelocityMin = 0.8;
+Blocks.titan.ammoTypes.get(Items.carbide).fragBullet.splashDamage = 250;
+Blocks.titan.ammoTypes.get(Items.carbide).lifetime = 100;
+Blocks.titan.ammoTypes.get(Items.carbide).speed = 4.50;
+Blocks.titan.ammoTypes.get(Items.carbide).rangeChange = 240;
