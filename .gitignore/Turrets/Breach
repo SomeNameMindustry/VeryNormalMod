@@ -11,3 +11,18 @@ Blocks.breach.ammoTypes.get(Items.beryllium).damage = 87.35;
 Blocks.breach.ammoTypes.get(Items.beryllium).pierceArmor = true;
 Blocks.breach.ammoTypes.get(Items.beryllium).pierceCap = 22;
 Blocks.breach.ammoTypes.get(Items.beryllium).lifetime = 282;
+Blocks.breach.ammoTypes.get(Items.beryllium).buildingDamageMultiplier = -0.1;
+
+Blocks.breach.ammoTypes.get(Items.tungsten).lifetime = 315;
+Blocks.breach.ammoTypes.get(Items.tungsten).speed = 12;
+Blocks.breach.ammoTypes.get(Items.tungsten).damage = 137.75;
+Blocks.breach.ammoTypes.get(Items.tungsten).pierceCap = 11;
+Blocks.breach.ammoTypes.get(Items.tungsten).pierceArmor = true;
+Blocks.breach.ammoTypes.get(Items.tungsten).buildingDamageMultiplier = -0.1;
+
+Blocks.breach.ammoTypes.get(Items.carbide).damage = 535;
+Blocks.breach.ammoTypes.get(Items.carbide).speed = 18;
+Blocks.breach.ammoTypes.get(Items.carbide).lifetime = 223;
+Blocks.breach.ammoTypes.get(Items.carbide).pierceCap = 5;
+Blocks.breach.ammoTypes.get(Items.carbide).buildingDamageMultiplier = -0.1;
+Blocks.breach.ammoTypes.get(Items.carbide).fragBullet.buildingDamageMultiplier = -0.1;
