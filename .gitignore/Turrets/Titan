@@ -1,0 +1,22 @@
+/*
+
+Truly titanic
+
+*/
+
+Blocks.titan.health = 8000;
+Blocks.titan.armor = 45;
+Blocks.titan.requirements = ItemStack.with(Items.thorium, 800, Items.silicon, 600, Items.tungsten, 500);
+Blocks.titan.range = 850;
+Blocks.titan.reload = 552;
+Blocks.titan.itemCapacity = 40;
+Blocks.titan.maxAmmo = 48;
+Blocks.titan.size = 8;
+Blocks.titan.ammoTypes.get(Items.thorium).speed = 10;
+Blocks.titan.ammoTypes.get(Items.thorium).trailWidth = 6.7;
+Blocks.titan.ammoTypes.get(Items.thorium).trailLength = 64;
+Blocks.titan.ammoTypes.get(Items.thorium).lifetime = 35;
+Blocks.titan.ammoTypes.get(Items.thorium).damage = 1050;
+Blocks.titan.ammoTypes.get(Items.thorium).splashDamage = 1400;
+Blocks.titan.ammoTypes.get(Items.thorium).splashDamageRadius = 130;
+
