@@ -28,7 +28,7 @@ Blocks.titan.ammoTypes.get(Items.oxide).splashDamage = 720;
 Blocks.titan.ammoTypes.get(Items.oxide).ammoMultiplier = 8;
 Blocks.titan.ammoTypes.get(Items.oxide).trailLength = 104;
 
-Blocks.titan.ammoTypes.get(Items.carbide).reloadMultiplier = 0.55;
+Blocks.titan.ammoTypes.get(Items.carbide).reloadMultiplier = 0.85;
 Blocks.titan.ammoTypes.get(Items.carbide).fragBullets = 48;
 Blocks.titan.ammoTypes.get(Items.carbide).fragLifeMin = 0.25;
 Blocks.titan.ammoTypes.get(Items.carbide).fragLifeMax = 0.75;
