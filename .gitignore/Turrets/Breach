@@ -24,5 +24,10 @@ Blocks.breach.ammoTypes.get(Items.carbide).damage = 535;
 Blocks.breach.ammoTypes.get(Items.carbide).speed = 18;
 Blocks.breach.ammoTypes.get(Items.carbide).lifetime = 223;
 Blocks.breach.ammoTypes.get(Items.carbide).pierceCap = 5;
+Blocks.breach.ammoTypes.get(Items.carbide).pierce = true;
 Blocks.breach.ammoTypes.get(Items.carbide).buildingDamageMultiplier = -0.1;
 Blocks.breach.ammoTypes.get(Items.carbide).fragBullet.buildingDamageMultiplier = -0.1;
+Blocks.breach.ammoTypes.get(Items.carbide).pierceArmor = true;
+Blocks.breach.ammoTypes.get(Items.carbide).fragBullet.speed = 18.2;
+Blocks.breach.ammoTypes.get(Items.carbide).fragBullet.pierceCap = 44;
+
