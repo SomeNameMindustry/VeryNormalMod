@@ -1,0 +1,13 @@
+/*
+
+Breaches EVERYTHING
+
+*/
+
+
+Blocks.breach.range = 285;
+Blocks.breach.ammoTypes.get(Items.beryllium).speed = 11.25;
+Blocks.breach.ammoTypes.get(Items.beryllium).damage = 87.35;
+Blocks.breach.ammoTypes.get(Items.beryllium).pierceArmor = true;
+Blocks.breach.ammoTypes.get(Items.beryllium).pierceCap = 22;
+Blocks.breach.ammoTypes.get(Items.beryllium).lifetime = 282;
