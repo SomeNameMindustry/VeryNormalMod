@@ -1,8 +1,13 @@
+
 /*
 
 IT FLIES EVERYWHERE, now there are bullets all over the map
 
 */
+
+Blocks.disperse.description = "Fires MANY bullets in most directions, works as an AA turret for medium/long distances, also good as an shotgun. 
+Pick tunsgten for basic experience, silicon for hard homing, thorium for precision/splash and surge for absolute domination
+";
 
 Blocks.disperse.reload = 27;
 Blocks.disperse.ammoPerShot = 1;
@@ -10,6 +15,8 @@ Blocks.disperse.maxAmmo = 40;
 Blocks.disperse.inaccuracy = 128;
 Blocks.disperse.shoot.shots = 64;
 Blocks.disperse.shoot.shotDelay = 0.25;
+
+
 
 Blocks.disperse.ammoTypes.get(Items.tungsten).homingPower = 0.01875;
 Blocks.disperse.ammoTypes.get(Items.tungsten).homingRange = 320;
@@ -22,9 +29,26 @@ Blocks.disperse.ammoTypes.get(Items.silicon).homingPower = 0.36;
 Blocks.disperse.ammoTypes.get(Items.silicon).reloadMultiplier = 0.85;
 
 Blocks.disperse.ammoTypes.get(Items.thorium).speed = 22.75;
+Blocks.disperse.ammoTypes.get(Items.thorium).lifetime = 13;
 Blocks.disperse.ammoTypes.get(Items.thorium).damage = 47.5;
 Blocks.disperse.ammoTypes.get(Items.thorium).inaccuracy = -120;
 Blocks.disperse.ammoTypes.get(Items.thorium).splashDamage = 23.5;
 Blocks.disperse.ammoTypes.get(Items.thorium).splashDamageRadius = 22;
 Blocks.disperse.ammoTypes.get(Items.thorium).reloadMultiplier = 0.65;
 
+
+
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).intervalBullet.lightningLength = 3;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).intervalBullet.lightningLengthRand = 1;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).intervalBullet.lightning = 8;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).intervalBullet.lightningCone = 360;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).lightningDamage = 32;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).reloadMultiplier = 0.35;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).pierce = true;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).pierceCap = 5;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).inaccuracy = 32;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).lightningDamage = 32;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).lightning = 9;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).lightningLengthRand = 12;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).intervalBullets = 2;
+Blocks.disperse.ammoTypes.get(Items.surgeAlloy).bulletInterval = 6;
