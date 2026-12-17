@@ -15,8 +15,16 @@ Blocks.disperse.ammoTypes.get(Items.tungsten).homingPower = 0.01875;
 Blocks.disperse.ammoTypes.get(Items.tungsten).homingRange = 320;
 
 Blocks.disperse.ammoTypes.get(Items.silicon).damage = 32.75;
-Blocks.disperse.ammoTypes.get(Items.silicon).pierceArmor = true;sd 
+Blocks.disperse.ammoTypes.get(Items.silicon).pierceArmor = true;
 Blocks.disperse.ammoTypes.get(Items.silicon).homingRange = 240;
 Blocks.disperse.ammoTypes.get(Items.silicon).homingDelay = 18;
 Blocks.disperse.ammoTypes.get(Items.silicon).homingPower = 0.36;
 Blocks.disperse.ammoTypes.get(Items.silicon).reloadMultiplier = 0.85;
+
+Blocks.disperse.ammoTypes.get(Items.thorium).speed = 22.75;
+Blocks.disperse.ammoTypes.get(Items.thorium).damage = 47.5;
+Blocks.disperse.ammoTypes.get(Items.thorium).inaccuracy = -120;
+Blocks.disperse.ammoTypes.get(Items.thorium).splashDamage = 23.5;
+Blocks.disperse.ammoTypes.get(Items.thorium).splashDamageRadius = 22;
+Blocks.disperse.ammoTypes.get(Items.thorium).reloadMultiplier = 0.65;
+
