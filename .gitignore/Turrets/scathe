@@ -9,7 +9,7 @@ WE HAVE NUKES
 Blocks.scathe.size = 10;
 Blocks.scathe.shoot.firstShotDelay = 3;
 Blocks.scathe.reload = 1350;
-Blocks.scathe.shake = 25
+Blocks.scathe.shake = 25;
 
 
 Blocks.scathe.ammoTypes.get(Items.carbide).spawnUnit.armor = 20;
