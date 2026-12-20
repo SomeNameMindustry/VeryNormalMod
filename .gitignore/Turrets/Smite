@@ -1,0 +1,28 @@
+/*
+
+  SMITE YOUR FOES WITH TRUE POWER
+
+*/
+
+Blocks.smite.range = 620;
+Blocks.smite.reload = 400;
+
+Blocks.smite.shoot.source.shots = 9;
+Blocks.smite.shoot.source.barrels = 3;
+Blocks.smite.shoot.dest[0].scl = 24;
+Blocks.smite.shoot.dest[0].mag = 1;
+
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).damage = 237.5;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).speed = 28;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).lifetime = 22.5;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).homingPower = 0.2;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).homingRange = 35;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).homingDelay = 2;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).trailLength = 81;
+
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).intervalBullet.damage = 85
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).bulletInterval = 9;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).intervalBullet.lightningLength = 15;
+
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).fragBullet = Blocks.smite.ammoTypes.get(Items.surgeAlloy).intervalBullet;
+Blocks.smite.ammoTypes.get(Items.surgeAlloy).fragBullets = 4;
