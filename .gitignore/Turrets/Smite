@@ -4,8 +4,12 @@
 
 */
 
+Blocks.smite.health = 17850;
+Blocks.smite.armor = 23;
 Blocks.smite.range = 620;
 Blocks.smite.reload = 400;
+Blocks.smite.description = "Fires a power wave of lightning orbs that SMITES anything it touches";
+Blocks.smite.coolantMultiplier = 3.5;
 
 Blocks.smite.shoot.source.shots = 9;
 Blocks.smite.shoot.source.barrels = 3;
