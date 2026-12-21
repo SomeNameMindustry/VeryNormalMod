@@ -1,0 +1,22 @@
+/*
+
+Fires multiple lasers with a delay, the more time, the more powerful, keeps firing even when unwanted(limit of 50x)
+
+*/
+
+Blocks.sublimate.shoot.shots = 50;
+Blocks.sublimate.shoot.shotDelay = 9.6;
+
+Blocks.sublimate.ammoTypes.get(Liquids.ozone).damage = 3.5;
+Blocks.sublimate.ammoTypes.get(Liquids.ozone).damageInterval = 3;
+Blocks.sublimate.ammoTypes.get(Liquids.ozone).knockback = -0.35;
+Blocks.sublimate.ammoTypes.get(Liquids.ozone).fragBullet = Blocks.scorch.ammoTypes.get(Items.coal);
+Blocks.sublimate.ammoTypes.get(Liquids.ozone).fragBullets = 1;
+Blocks.sublimate.ammoTypes.get(Liquids.ozone).intervalBullet = Blocks.scorch.ammoTypes.get(Items.coal);
+Blocks.sublimate.ammoTypes.get(Liquids.ozone).intervalBullets = 3;
+
+Blocks.sublimate.ammoTypes.get(Liquids.cyanogen).damage = 9.75;
+Blocks.sublimate.ammoTypes.get(Liquids.cyanogen).damageInteval = 3;
+Blocks.sublimate.ammoTypes.get(Liquids.cyanogen).width = 0.75;
+Blocks.sublimate.ammoTypes.get(Liquids.cyanogen).intervalBullet = Blocks.sublimate.ammoTypes.get(Liquids.ozone);
+Blocks.sublimate.ammoTypes.get(Liquids.cyanogen).bulletInterval = 65536;
